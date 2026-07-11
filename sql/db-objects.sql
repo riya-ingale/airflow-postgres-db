@@ -1,0 +1,20 @@
+DROP TABLE IF EXISTS books_staging;
+CREATE TABLE IF NOT EXISTS books_staging (
+	id SERIAL PRIMARY KEY,
+	title TEXT NOT NULL,
+	authors TEXT,
+	price TEXT,
+	rating TEXT,
+	creation_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+DROP TABLE IF EXISTS books;
+CREATE TABLE IF NOT EXISTS books (
+	id SERIAL PRIMARY KEY,
+	title TEXT NOT NULL,
+	authors TEXT,
+	price TEXT,
+	rating TEXT,
+	creation_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
