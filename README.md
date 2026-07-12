@@ -1,4 +1,4 @@
-# Batch Data Ingestion Pipeline with Apache Airflow, PostgreSQL, and Docker
+## Batch Data Ingestion Pipeline with Apache Airflow, PostgreSQL, and Docker
 
 1. An Apache Airflow pipeline that scrapes book listings from Amazon search results and loads them into a PostgreSQL warehouse table. 
 2. I built this as a small hands-on project to learn the foundational concepts of Airflow, PostgreSQL, Docker, and production data engineering patterns. 
