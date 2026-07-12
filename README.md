@@ -53,7 +53,7 @@ A scraper returning zero rows (e.g., Amazon changes their page layout and the CS
 
 Fix: row count is checked via a `ShortCircuitOperator` before the swap runs. A zero-row scrape halts the pipeline before `swap_to_production` ever executes.
 
-## Design decisions worth calling out
+## Design decisions
 
 - **Airflow Variable for the scrape row limit** (`AMAZON_BOOKS_FETCH_LIMIT`) -  keeps a frequently-tuned operational parameter changeable from the Airflow UI without a code deploy.
 - **Schema (`db-objects.sql`) managed outside the DAG** - DDL is applied once, deliberately, rather than re-run implicitly on every DAG parse or execution.
